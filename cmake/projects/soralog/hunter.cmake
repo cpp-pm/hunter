@@ -39,6 +39,17 @@ hunter_add_version(
     31ab38075ac490ed6bfc2bd7cefe5e9ffa9f39ac
 )
 
+hunter_add_version(
+    PACKAGE_NAME
+    soralog
+    VERSION
+    "0.5.0"
+    URL
+    "https://github.com/xDimon/soralog/archive/68d5f6b8c2fc2c5ee47fa07196097e570f21a229.tar.gz"
+    SHA1
+    6e4d0b34815c4a2103cb4e3c05f74e1aca7f135c
+)
+
 hunter_cmake_args(
     soralog
     CMAKE_ARGS
