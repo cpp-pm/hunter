@@ -45,9 +45,9 @@ hunter_add_version(
     VERSION
     "0.5.0"
     URL
-    "https://github.com/xDimon/soralog/archive/68d5f6b8c2fc2c5ee47fa07196097e570f21a229.tar.gz"
+    "https://github.com/xDimon/soralog/archive/refs/tags/v0.5.0.tar.gz"
     SHA1
-    6e4d0b34815c4a2103cb4e3c05f74e1aca7f135c
+    75ae6f2253b2c9345ee12cb928f12e5fc2f3cbac
 )
 
 hunter_cmake_args(
